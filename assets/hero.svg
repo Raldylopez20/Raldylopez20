@@ -21,7 +21,7 @@
     <linearGradient id="cardSheen" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
       <stop offset="42%" stop-color="#F5E6C8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#F5E6C8" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#F5E6C8" stop-opacity="0.22"/>
       <stop offset="58%" stop-color="#F5E6C8" stop-opacity="0"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
@@ -30,11 +30,6 @@
       <stop offset="0%" stop-color="#C9A96E" stop-opacity="0.72"/>
       <stop offset="45%" stop-color="#2D2C28" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="#C9A96E" stop-opacity="0.42"/>
-    </linearGradient>
-
-    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#121216"/>
-      <stop offset="100%" stop-color="#0B0B0D"/>
     </linearGradient>
 
     <linearGradient id="progGold" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -73,34 +68,6 @@
 
     <clipPath id="flowClip">
       <rect x="48" y="216" width="490" height="24"/>
-    </clipPath>
-
-    <!-- Synchronized Typing ClipPaths for the 3 Terminal Commands -->
-    <clipPath id="typeCmd1">
-      <rect x="0" y="-14" width="0" height="20">
-        <animate attributeName="width"
-          values="0; 0; 180; 180; 0"
-          keyTimes="0; 0.418; 0.455; 0.96; 1"
-          dur="8.4s" repeatCount="indefinite" />
-      </rect>
-    </clipPath>
-
-    <clipPath id="typeCmd2">
-      <rect x="0" y="24" width="0" height="20">
-        <animate attributeName="width"
-          values="0; 0; 180; 180; 0"
-          keyTimes="0; 0.495; 0.540; 0.96; 1"
-          dur="8.4s" repeatCount="indefinite" />
-      </rect>
-    </clipPath>
-
-    <clipPath id="typeCmd3">
-      <rect x="0" y="76" width="0" height="20">
-        <animate attributeName="width"
-          values="0; 0; 180; 180; 0"
-          keyTimes="0; 0.585; 0.630; 0.96; 1"
-          dur="8.4s" repeatCount="indefinite" />
-      </rect>
     </clipPath>
   </defs>
 
@@ -262,9 +229,9 @@
 
     .float-card { animation: floatCard 5.2s ease-in-out infinite; }
     .top-shimmer { animation: sweepTop 8.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
-    .card-sheen { animation: sheenCard 4.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .card-sheen { animation: sheenCard 4.7s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
     .online-dot { animation: onlinePulse 2.4s ease-in-out infinite; }
-    .cursor-blink { animation: cursorBlink 0.75s steps(1) infinite; }
+    .cursor-blink { animation: cursorBlink 0.7s steps(1) infinite; }
     .halo-pulse { animation: haloBreathe 5.2s ease-in-out infinite; }
     .signal-beam { animation: signalTravel 3.8s linear infinite; }
     .p1 { animation: driftUp1 5.5s ease-in-out infinite; }
@@ -319,20 +286,20 @@
 
     <text x="50" y="276" class="tech-strip">REACT  ·  NEXT.JS  ·  NODE.JS  ·  PHP  ·  LARAVEL  ·  SUPABASE  ·  MYSQL</text>
 
-    <!-- RIGHT SECTION: DUAL-SIDED FLIPPING CARD CENTERED AT (712, 160) -->
+    <!-- RIGHT SECTION: DUAL-SIDED FLIPPING CARD -->
     <g transform="translate(712, 160)">
       <g class="float-card" filter="url(#cardShadow)">
 
-        <!-- FRONT FACE: PERSONAL PROFILE CARD (3s visible -> flips) -->
+        <!-- FRONT FACE: PERSONAL PROFILE CARD (3.0s) -->
         <g opacity="1">
           <animateTransform attributeName="transform" type="scale"
             values="1 1; 1 1; 0.001 1; 0.001 1; 0.001 1; 0.001 1; 1 1"
-            keyTimes="0; 0.357; 0.383; 0.384; 0.973; 0.974; 1"
-            dur="8.4s" repeatCount="indefinite" />
+            keyTimes="0; 0.319; 0.343; 0.344; 0.976; 0.977; 1"
+            dur="9.4s" repeatCount="indefinite" />
           <animate attributeName="opacity"
             values="1; 1; 1; 0; 0; 1; 1"
-            keyTimes="0; 0.357; 0.383; 0.384; 0.973; 0.974; 1"
-            dur="8.4s" repeatCount="indefinite" />
+            keyTimes="0; 0.319; 0.343; 0.344; 0.976; 0.977; 1"
+            dur="9.4s" repeatCount="indefinite" />
 
           <rect x="-106" y="-126" width="212" height="252" rx="14" fill="#111114" stroke="url(#cardBorderGrad)" stroke-width="1.2"/>
           <g clip-path="url(#cardInnerClip)">
@@ -356,18 +323,19 @@
           </g>
         </g>
 
-        <!-- BACK FACE: LIVE TYPING & COMPILING SENIOR TERMINAL (4.5s sequence) -->
+        <!-- BACK FACE: LIVE TYPING & COMPILING TERMINAL (5.5s) -->
         <g opacity="0">
           <animateTransform attributeName="transform" type="scale"
             values="0.001 1; 0.001 1; 0.001 1; 1 1; 1 1; 0.001 1; 0.001 1; 0.001 1"
-            keyTimes="0; 0.383; 0.384; 0.411; 0.946; 0.973; 0.974; 1"
-            dur="8.4s" repeatCount="indefinite" />
+            keyTimes="0; 0.343; 0.344; 0.367; 0.952; 0.976; 0.977; 1"
+            dur="9.4s" repeatCount="indefinite" />
           <animate attributeName="opacity"
             values="0; 0; 1; 1; 1; 1; 0; 0"
-            keyTimes="0; 0.383; 0.384; 0.411; 0.946; 0.973; 0.974; 1"
-            dur="8.4s" repeatCount="indefinite" />
+            keyTimes="0; 0.343; 0.344; 0.367; 0.952; 0.976; 0.977; 1"
+            dur="9.4s" repeatCount="indefinite" />
 
-          <rect x="-106" y="-126" width="212" height="252" rx="14" fill="url(#termBg)" stroke="url(#cardBorderGrad)" stroke-width="1.2"/>
+          <!-- Solid obsidian terminal background so sliding typing curtains blend invisibly -->
+          <rect x="-106" y="-126" width="212" height="252" rx="14" fill="#0E0E12" stroke="url(#cardBorderGrad)" stroke-width="1.2"/>
           <g clip-path="url(#cardInnerClip)">
             <rect x="-106" y="-126" width="212" height="32" fill="#15151A"/>
             <line x1="-106" y1="-94" x2="106" y2="-94" stroke="#232329" stroke-width="1"/>
@@ -377,58 +345,97 @@
             <text x="90" y="-106.5" text-anchor="end" class="term-title">raldy@prod:~</text>
 
             <g transform="translate(-91, -74)">
-              <!-- 1. $ whoami (typed) -->
-              <g clip-path="url(#typeCmd1)">
-                <text x="0" y="0" class="term-prompt">$</text>
-                <text x="11" y="0" class="term-cmd">whoami</text>
+              <!-- LINE 1: $ whoami (typed by sliding curtain + gold caret) -->
+              <text x="0" y="0" class="term-prompt">$</text>
+              <text x="11" y="0" class="term-cmd">whoami</text>
+              <g>
+                <animateTransform attributeName="transform" type="translate"
+                  values="10 0; 10 0; 72 0; 195 0; 195 0"
+                  keyTimes="0; 0.378; 0.441; 0.445; 1"
+                  dur="9.4s" repeatCount="indefinite" />
+                <rect x="0" y="-11" width="185" height="14" fill="#0E0E12"/>
+                <rect x="0" y="-10" width="5.5" height="11" rx="1" fill="#C9A96E">
+                  <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.375;0.378;0.441;0.444;1" dur="9.4s" repeatCount="indefinite"/>
+                </rect>
               </g>
-              <text x="0" y="15" class="term-out" opacity="0">Ing. Raldy Lopez · Senior
-                <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.460;0.470;0.96;1" dur="8.4s" repeatCount="indefinite"/>
-              </text>
 
-              <!-- 2. stack core typed -->
-              <g clip-path="url(#typeCmd2)">
+              <!-- OUTPUT 1 -->
+              <g opacity="0">
+                <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.448;0.458;0.96;1" dur="9.4s" repeatCount="indefinite"/>
+                <text x="0" y="15" class="term-out">Ing. Raldy Lopez · Senior</text>
+              </g>
+
+              <!-- LINE 2: $ stack core (typed by sliding curtain + gold caret) -->
+              <g opacity="0">
+                <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.474;0.479;0.96;1" dur="9.4s" repeatCount="indefinite"/>
                 <text x="0" y="37" class="term-prompt">$</text>
                 <text x="11" y="37" class="term-cmd">stack --core</text>
+                <g>
+                  <animateTransform attributeName="transform" type="translate"
+                    values="10 0; 10 0; 110 0; 195 0; 195 0"
+                    keyTimes="0; 0.479; 0.553; 0.557; 1"
+                    dur="9.4s" repeatCount="indefinite" />
+                  <rect x="0" y="26" width="185" height="14" fill="#0E0E12"/>
+                  <rect x="0" y="27" width="5.5" height="11" rx="1" fill="#C9A96E">
+                    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.476;0.479;0.553;0.556;1" dur="9.4s" repeatCount="indefinite"/>
+                  </rect>
+                </g>
               </g>
+
+              <!-- OUTPUT 2 -->
               <g opacity="0">
-                <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.545;0.558;0.96;1" dur="8.4s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.560;0.570;0.96;1" dur="9.4s" repeatCount="indefinite"/>
                 <text x="0" y="52" class="term-out">React · Next.js · Node</text>
                 <text x="0" y="65" class="term-out">PHP · Laravel · Supabase</text>
               </g>
 
-              <!-- 3. deploy prod typed -->
-              <g clip-path="url(#typeCmd3)">
+              <!-- LINE 3: $ deploy prod (typed by sliding curtain + gold caret) -->
+              <g opacity="0">
+                <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.591;0.596;0.96;1" dur="9.4s" repeatCount="indefinite"/>
                 <text x="0" y="88" class="term-prompt">$</text>
                 <text x="11" y="88" class="term-cmd">deploy --prod</text>
+                <g>
+                  <animateTransform attributeName="transform" type="translate"
+                    values="10 0; 10 0; 116 0; 195 0; 195 0"
+                    keyTimes="0; 0.596; 0.670; 0.674; 1"
+                    dur="9.4s" repeatCount="indefinite" />
+                  <rect x="0" y="77" width="185" height="14" fill="#0E0E12"/>
+                  <rect x="0" y="78" width="5.5" height="11" rx="1" fill="#C9A96E">
+                    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.593;0.596;0.670;0.673;1" dur="9.4s" repeatCount="indefinite"/>
+                  </rect>
+                </g>
               </g>
 
-              <!-- 4. Live Compiling Progress Bar -->
+              <!-- COMPILING PROGRESS BAR (uses scaleX transform from 0 -> 1!) -->
               <g opacity="0">
-                <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.635;0.642;0.96;1" dur="8.4s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.676;0.681;0.96;1" dur="9.4s" repeatCount="indefinite"/>
                 <rect x="0" y="96" width="180" height="5" rx="2.5" fill="#1C1C22"/>
-                <rect x="0" y="96" width="0" height="5" rx="2.5" fill="url(#progGold)">
-                  <animate attributeName="width"
-                    values="0; 0; 180; 180; 0"
-                    keyTimes="0; 0.642; 0.715; 0.96; 1"
-                    dur="8.4s" repeatCount="indefinite" />
-                </rect>
+                <g>
+                  <animateTransform attributeName="transform" type="scale"
+                    values="0.01 1; 0.01 1; 1 1; 1 1; 0.01 1"
+                    keyTimes="0; 0.681; 0.761; 0.96; 1"
+                    dur="9.4s" repeatCount="indefinite" />
+                  <rect x="0" y="96" width="180" height="5" rx="2.5" fill="url(#progGold)"/>
+                </g>
               </g>
 
-              <!-- 5. Staggered Deploy Confirmations -->
-              <text x="0" y="116" class="term-ok" opacity="0">✓ ClickMenu · LIVE
-                <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.720;0.730;0.96;1" dur="8.4s" repeatCount="indefinite"/>
-              </text>
-              <text x="0" y="129" class="term-ok" opacity="0">✓ MediSys   · LIVE
-                <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.750;0.760;0.96;1" dur="8.4s" repeatCount="indefinite"/>
-              </text>
-              <text x="0" y="142" class="term-ok" opacity="0">✓ Blahk     · LIVE
-                <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.780;0.790;0.96;1" dur="8.4s" repeatCount="indefinite"/>
-              </text>
-
-              <!-- 6. Final Ready Prompt + Blinking Gold Cursor -->
+              <!-- STAGGERED DEPLOY RESULTS -->
               <g opacity="0">
-                <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.815;0.825;0.96;1" dur="8.4s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.768;0.775;0.96;1" dur="9.4s" repeatCount="indefinite"/>
+                <text x="0" y="116" class="term-ok">✓ ClickMenu · LIVE</text>
+              </g>
+              <g opacity="0">
+                <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.794;0.802;0.96;1" dur="9.4s" repeatCount="indefinite"/>
+                <text x="0" y="129" class="term-ok">✓ MediSys   · LIVE</text>
+              </g>
+              <g opacity="0">
+                <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.820;0.828;0.96;1" dur="9.4s" repeatCount="indefinite"/>
+                <text x="0" y="142" class="term-ok">✓ Blahk     · LIVE</text>
+              </g>
+
+              <!-- FINAL READY PROMPT + BLINKING CURSOR -->
+              <g opacity="0">
+                <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.848;0.855;0.96;1" dur="9.4s" repeatCount="indefinite"/>
                 <text x="0" y="162" class="term-prompt">$</text>
                 <text x="11" y="162" class="term-cmd">ready</text>
                 <rect class="cursor-blink" x="48" y="152" width="6.5" height="12" rx="1" fill="#C9A96E"/>
