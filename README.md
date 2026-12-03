@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://raldylopez20.github.io/Landing-page-personal-de-servicios/">
-    <img src="./assets/hero.svg?v=6" alt="Ing. Raldy Lopez — Full Stack Developer" width="100%" />
+    <img src="./assets/hero.svg?v=7" alt="Ing. Raldy Lopez — Full Stack Developer" width="100%" />
   </a>
 </div>
 
@@ -31,7 +31,7 @@ Desarrollo plataformas web, productos SaaS y experiencias digitales a medida con
     </td>
     <td width="52%" valign="middle" align="center">
       <a href="https://getclickmenu.com/">
-        <img src="./assets/projects/clickmenu.png" alt="ClickMenu — Smart Digital Menu SaaS" width="100%" />
+        <img src="./assets/projects/clickmenu.png?v=7" alt="ClickMenu — Smart Digital Menu SaaS" width="100%" />
       </a>
     </td>
   </tr>
@@ -52,7 +52,7 @@ Desarrollo plataformas web, productos SaaS y experiencias digitales a medida con
     </td>
     <td width="52%" valign="middle" align="center">
       <a href="https://getmedisys.com/">
-        <img src="./assets/projects/medisys.png" alt="MediSys — Medical Practice SaaS" width="100%" />
+        <img src="./assets/projects/medisys.png?v=7" alt="MediSys — Medical Practice SaaS" width="100%" />
       </a>
     </td>
   </tr>
@@ -73,7 +73,7 @@ Desarrollo plataformas web, productos SaaS y experiencias digitales a medida con
     </td>
     <td width="52%" valign="middle" align="center">
       <a href="https://blahkcolors.com/">
-        <img src="./assets/projects/blahkcolors.png" alt="Blahk Colors — Fashion E-Commerce" width="100%" />
+        <img src="./assets/projects/blahkcolors.png?v=7" alt="Blahk Colors — Fashion E-Commerce" width="100%" />
       </a>
     </td>
   </tr>
@@ -96,7 +96,7 @@ Desarrollo plataformas web, productos SaaS y experiencias digitales a medida con
     </td>
     <td width="52%" valign="middle" align="center">
       <a href="https://raldylopez20.github.io/Modeling-Portfolio/">
-        <img src="./assets/projects/modeling.png" alt="Raldy Lopez — Modeling Portfolio" width="100%" />
+        <img src="./assets/projects/modeling.png?v=7" alt="Raldy Lopez — Modeling Portfolio" width="100%" />
       </a>
     </td>
   </tr>
@@ -107,7 +107,7 @@ Desarrollo plataformas web, productos SaaS y experiencias digitales a medida con
 ### Arquitectura y Tecnologías · Stack & Capabilities
 
 <div align="center">
-  <img src="./assets/stack.svg" alt="Technical Stack — Frontend, Backend, Data & Craft" width="100%" />
+  <img src="./assets/stack.svg?v=7" alt="Technical Stack — Frontend, Backend, Data & Craft" width="100%" />
 </div>
 
 <br />
@@ -116,20 +116,20 @@ Desarrollo plataformas web, productos SaaS y experiencias digitales a medida con
 
 <div align="center">
   <a href="https://www.linkedin.com/in/raldy-l%C3%B3pez-368420230/">
-    <img src="./assets/btn-linkedin.svg" alt="LinkedIn" width="210" />
+    <img src="./assets/btn-linkedin.svg?v=7" alt="LinkedIn" width="210" />
   </a>
   &nbsp;&nbsp;
   <a href="mailto:raldysteven@hotmail.com">
-    <img src="./assets/btn-email.svg" alt="Email" width="210" />
+    <img src="./assets/btn-email.svg?v=7" alt="Email" width="210" />
   </a>
   &nbsp;&nbsp;
   <a href="https://www.instagram.com/raldylopez/">
-    <img src="./assets/btn-instagram.svg" alt="Instagram" width="210" />
+    <img src="./assets/btn-instagram.svg?v=7" alt="Instagram" width="210" />
   </a>
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/footer.svg" alt="Engineered for scale. Crafted with precision." width="100%" />
+  <img src="./assets/footer.svg?v=7" alt="Engineered for scale. Crafted with precision." width="100%" />
 </div>

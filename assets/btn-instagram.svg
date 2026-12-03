@@ -1,6 +1,17 @@
-<svg width="210" height="40" viewBox="0 0 210 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0.5" y="0.5" width="209" height="39" rx="8" fill="#0D0D10" stroke="#262522" stroke-width="1"/>
-  <rect x="0.5" y="10" width="2" height="20" rx="1" fill="#C9A96E"/>
-  <text x="20" y="24" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" letter-spacing="1.8" fill="#F5F2EB" font-weight="500">INSTAGRAM</text>
-  <text x="190" y="24" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#C9A96E">↗</text>
+<svg width="210" height="42" viewBox="0 0 210 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="bRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="209" height="41" rx="20.5" fill="#0B0C0F"/>
+  <rect x="0.5" y="0.5" width="209" height="41" rx="20.5" fill="url(#bFill)" stroke="url(#bRim)" stroke-width="1"/>
+  <line x1="28" y1="1.5" x2="182" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="0.8"/>
+  <text x="26" y="25" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="11.5" letter-spacing="1.6" fill="#F5F5F7" font-weight="600">INSTAGRAM</text>
+  <text x="186" y="25" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#D1D1D6">↗</text>
 </svg>

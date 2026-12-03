@@ -1,144 +1,85 @@
 <svg width="860" height="236" viewBox="0 0 860 236" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="stackBg" x1="0" y1="0" x2="860" y2="236" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0C0C0F"/>
-      <stop offset="100%" stop-color="#09090B"/>
+      <stop offset="0%" stop-color="#0D0E12"/>
+      <stop offset="100%" stop-color="#08090C"/>
     </linearGradient>
-    <linearGradient id="goldAccent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#C9A96E" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#C9A96E" stop-opacity="0.08"/>
+    <linearGradient id="glassCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="glassStroke" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+    </linearGradient>
+    <linearGradient id="silverLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.05"/>
     </linearGradient>
   </defs>
 
   <style>
-    .col-num {
-      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
-      font-size: 9.5px;
-      letter-spacing: 2px;
-      fill: #C9A96E;
-      font-weight: 600;
-    }
-    .col-title {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-      font-size: 13px;
-      letter-spacing: 1.6px;
-      fill: #F5F2EB;
-      font-weight: 600;
-    }
-    .item {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-      font-size: 12.5px;
-      fill: #B6B3AC;
-      font-weight: 400;
-    }
-    .item-sub {
-      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
-      font-size: 9.5px;
-      fill: #67655E;
-    }
+    .col-num { font-family: 'SFMono-Regular', Consolas, monospace; font-size: 9.5px; letter-spacing: 1.8px; fill: #8E8E93; font-weight: 600; }
+    .col-title { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif; font-size: 13px; letter-spacing: 1.4px; fill: #F5F5F7; font-weight: 600; }
+    .item { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif; font-size: 12.5px; fill: #C7C7CC; font-weight: 400; }
   </style>
 
-  <!-- Container -->
-  <rect x="0.5" y="0.5" width="859" height="235" rx="10" fill="url(#stackBg)" stroke="#222227" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="859" height="235" rx="20" fill="url(#stackBg)" stroke="url(#glassStroke)" stroke-width="1"/>
 
-  <!-- Column dividers -->
-  <line x1="215" y1="22" x2="215" y2="214" stroke="#1C1C21" stroke-width="1"/>
-  <line x1="430" y1="22" x2="430" y2="214" stroke="#1C1C21" stroke-width="1"/>
-  <line x1="645" y1="22" x2="645" y2="214" stroke="#1C1C21" stroke-width="1"/>
+  <rect x="16" y="16" width="198" height="204" rx="14" fill="url(#glassCard)" stroke="url(#glassStroke)" stroke-width="0.9"/>
+  <rect x="226" y="16" width="198" height="204" rx="14" fill="url(#glassCard)" stroke="url(#glassStroke)" stroke-width="0.9"/>
+  <rect x="436" y="16" width="198" height="204" rx="14" fill="url(#glassCard)" stroke="url(#glassStroke)" stroke-width="0.9"/>
+  <rect x="646" y="16" width="198" height="204" rx="14" fill="url(#glassCard)" stroke="url(#glassStroke)" stroke-width="0.9"/>
 
-  <!-- COLUMN 1: FRONTEND -->
-  <g transform="translate(28, 34)">
+  <g transform="translate(34, 42)">
     <text x="0" y="0" class="col-num">01</text>
     <text x="0" y="20" class="col-title">FRONTEND</text>
-    <rect x="0" y="29" width="150" height="1" fill="url(#goldAccent)"/>
-
+    <rect x="0" y="29" width="160" height="1" fill="url(#silverLine)"/>
     <g transform="translate(0, 56)">
-      <rect x="0" y="-7" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="-1" class="item">React &amp; Next.js</text>
-
-      <rect x="0" y="21" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="27" class="item">JavaScript (ES6+)</text>
-
-      <rect x="0" y="49" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="55" class="item">Tailwind CSS</text>
-
-      <rect x="0" y="77" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="83" class="item">HTML5 &amp; CSS3</text>
-
-      <rect x="0" y="105" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="111" class="item">Responsive UI Systems</text>
+      <circle cx="2" cy="-5" r="2" fill="#E5E5EA"/><text x="12" y="-1" class="item">React &amp; Next.js</text>
+      <circle cx="2" cy="23" r="2" fill="#E5E5EA"/><text x="12" y="27" class="item">JavaScript (ES6+)</text>
+      <circle cx="2" cy="51" r="2" fill="#E5E5EA"/><text x="12" y="55" class="item">Tailwind CSS</text>
+      <circle cx="2" cy="79" r="2" fill="#E5E5EA"/><text x="12" y="83" class="item">HTML5 &amp; CSS3</text>
+      <circle cx="2" cy="107" r="2" fill="#E5E5EA"/><text x="12" y="111" class="item">Responsive Systems</text>
     </g>
   </g>
 
-  <!-- COLUMN 2: BACKEND -->
-  <g transform="translate(243, 34)">
+  <g transform="translate(244, 42)">
     <text x="0" y="0" class="col-num">02</text>
     <text x="0" y="20" class="col-title">BACKEND</text>
-    <rect x="0" y="29" width="150" height="1" fill="url(#goldAccent)"/>
-
+    <rect x="0" y="29" width="160" height="1" fill="url(#silverLine)"/>
     <g transform="translate(0, 56)">
-      <rect x="0" y="-7" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="-1" class="item">Node.js</text>
-
-      <rect x="0" y="21" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="27" class="item">PHP &amp; Laravel</text>
-
-      <rect x="0" y="49" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="55" class="item">REST API Architecture</text>
-
-      <rect x="0" y="77" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="83" class="item">Multi-Tenant SaaS</text>
-
-      <rect x="0" y="105" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="111" class="item">Auth &amp; Role Systems</text>
+      <circle cx="2" cy="-5" r="2" fill="#E5E5EA"/><text x="12" y="-1" class="item">Node.js</text>
+      <circle cx="2" cy="23" r="2" fill="#E5E5EA"/><text x="12" y="27" class="item">PHP &amp; Laravel</text>
+      <circle cx="2" cy="51" r="2" fill="#E5E5EA"/><text x="12" y="55" class="item">REST API Architecture</text>
+      <circle cx="2" cy="79" r="2" fill="#E5E5EA"/><text x="12" y="83" class="item">Multi-Tenant SaaS</text>
+      <circle cx="2" cy="107" r="2" fill="#E5E5EA"/><text x="12" y="111" class="item">Auth &amp; Role Systems</text>
     </g>
   </g>
 
-  <!-- COLUMN 3: DATA & INFRA -->
-  <g transform="translate(458, 34)">
+  <g transform="translate(454, 42)">
     <text x="0" y="0" class="col-num">03</text>
     <text x="0" y="20" class="col-title">DATA &amp; INFRA</text>
-    <rect x="0" y="29" width="150" height="1" fill="url(#goldAccent)"/>
-
+    <rect x="0" y="29" width="160" height="1" fill="url(#silverLine)"/>
     <g transform="translate(0, 56)">
-      <rect x="0" y="-7" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="-1" class="item">Supabase</text>
-
-      <rect x="0" y="21" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="27" class="item">MySQL &amp; PostgreSQL</text>
-
-      <rect x="0" y="49" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="55" class="item">XAMPP &amp; Local Stacks</text>
-
-      <rect x="0" y="77" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="83" class="item">Production Hosting</text>
-
-      <rect x="0" y="105" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="111" class="item">DNS &amp; SSL Deployment</text>
+      <circle cx="2" cy="-5" r="2" fill="#E5E5EA"/><text x="12" y="-1" class="item">Supabase</text>
+      <circle cx="2" cy="23" r="2" fill="#E5E5EA"/><text x="12" y="27" class="item">MySQL &amp; PostgreSQL</text>
+      <circle cx="2" cy="51" r="2" fill="#E5E5EA"/><text x="12" y="55" class="item">XAMPP &amp; Local Stacks</text>
+      <circle cx="2" cy="79" r="2" fill="#E5E5EA"/><text x="12" y="83" class="item">Production Hosting</text>
+      <circle cx="2" cy="107" r="2" fill="#E5E5EA"/><text x="12" y="111" class="item">DNS &amp; SSL Delivery</text>
     </g>
   </g>
 
-  <!-- COLUMN 4: DESIGN & WORKFLOW -->
-  <g transform="translate(673, 34)">
+  <g transform="translate(664, 42)">
     <text x="0" y="0" class="col-num">04</text>
     <text x="0" y="20" class="col-title">CRAFT &amp; TOOLS</text>
-    <rect x="0" y="29" width="150" height="1" fill="url(#goldAccent)"/>
-
+    <rect x="0" y="29" width="160" height="1" fill="url(#silverLine)"/>
     <g transform="translate(0, 56)">
-      <rect x="0" y="-7" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="-1" class="item">Figma &amp; UI/UX Design</text>
-
-      <rect x="0" y="21" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="27" class="item">Git &amp; GitHub Flow</text>
-
-      <rect x="0" y="49" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="55" class="item">Brand-First Interfaces</text>
-
-      <rect x="0" y="77" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="83" class="item">Performance &amp; SEO</text>
-
-      <rect x="0" y="105" width="3.5" height="3.5" fill="#C9A96E"/>
-      <text x="12" y="111" class="item">End-to-End Delivery</text>
+      <circle cx="2" cy="-5" r="2" fill="#E5E5EA"/><text x="12" y="-1" class="item">Figma &amp; UI/UX Design</text>
+      <circle cx="2" cy="23" r="2" fill="#E5E5EA"/><text x="12" y="27" class="item">Git &amp; GitHub Flow</text>
+      <circle cx="2" cy="51" r="2" fill="#E5E5EA"/><text x="12" y="55" class="item">Brand-First Interfaces</text>
+      <circle cx="2" cy="79" r="2" fill="#E5E5EA"/><text x="12" y="83" class="item">Performance &amp; SEO</text>
+      <circle cx="2" cy="107" r="2" fill="#E5E5EA"/><text x="12" y="111" class="item">End-to-End Delivery</text>
     </g>
   </g>
 </svg>

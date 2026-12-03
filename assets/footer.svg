@@ -1,42 +1,18 @@
 <svg width="860" height="96" viewBox="0 0 860 96" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="footBg" x1="0" y1="0" x2="860" y2="96" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B0B0E"/>
-      <stop offset="100%" stop-color="#0E0D0B"/>
+    <linearGradient id="fFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
     </linearGradient>
-    <linearGradient id="topGold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C9A96E" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#C9A96E" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#C9A96E" stop-opacity="0"/>
+    <linearGradient id="fRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.10"/>
     </linearGradient>
   </defs>
-
-  <style>
-    .quote {
-      font-family: Georgia, 'Times New Roman', Didot, serif;
-      font-size: 16px;
-      fill: #F5F2EB;
-      letter-spacing: 0.4px;
-    }
-    .quote-es {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-      font-size: 11.5px;
-      fill: #7F7C75;
-      letter-spacing: 0.3px;
-    }
-    .sig {
-      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
-      font-size: 10px;
-      letter-spacing: 2.2px;
-      fill: #C9A96E;
-    }
-  </style>
-
-  <rect x="0.5" y="0.5" width="859" height="95" rx="10" fill="url(#footBg)" stroke="#222227" stroke-width="1"/>
-  <rect x="120" y="0.5" width="620" height="1" fill="url(#topGold)"/>
-
-  <text x="36" y="42" class="quote">Engineered for scale. Crafted with precision.</text>
-  <text x="36" y="64" class="quote-es">Construido para escalar. Diseñado con precisión.</text>
-
-  <text x="824" y="52" text-anchor="end" class="sig">RL  ·  RALDYLOPEZ20</text>
+  <rect x="0.5" y="0.5" width="859" height="95" rx="20" fill="#0B0C0F"/>
+  <rect x="0.5" y="0.5" width="859" height="95" rx="20" fill="url(#fFill)" stroke="url(#fRim)" stroke-width="1"/>
+  <line x1="60" y1="1.2" x2="800" y2="1.2" stroke="#FFFFFF" stroke-opacity="0.30" stroke-width="0.8"/>
+  <text x="36" y="43" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif" font-size="16" font-weight="600" fill="#F5F5F7" letter-spacing="-0.2">Engineered for scale. Crafted with precision.</text>
+  <text x="36" y="65" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="12" fill="#8E8E93">Construido para escalar. Diseñado con precisión.</text>
+  <text x="824" y="53" text-anchor="end" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" letter-spacing="2" fill="#D1D1D6">RL  ·  RALDYLOPEZ20</text>
 </svg>
