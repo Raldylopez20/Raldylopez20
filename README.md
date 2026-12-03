@@ -115,7 +115,7 @@ Desarrollo plataformas web, productos SaaS y experiencias digitales a medida con
 ### Contacto · Connect
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/raldy-l%C3%B3pez-368420230/">
+  <a href="https://www.linkedin.com/in/ing-raldy-lopez">
     <img src="./assets/btn-linkedin.svg?v=8" alt="LinkedIn" width="210" />
   </a>
   &nbsp;&nbsp;
