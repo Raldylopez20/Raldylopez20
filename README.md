@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://raldylopez20.github.io/Landing-page-personal-de-servicios/">
-    <img src="./assets/hero.svg?v=7" alt="Ing. Raldy Lopez — Full Stack Developer" width="100%" />
+    <img src="./assets/hero.svg?v=8" alt="Ing. Raldy Lopez — Full Stack Developer" width="100%" />
   </a>
 </div>
 
@@ -116,20 +116,20 @@ Desarrollo plataformas web, productos SaaS y experiencias digitales a medida con
 
 <div align="center">
   <a href="https://www.linkedin.com/in/raldy-l%C3%B3pez-368420230/">
-    <img src="./assets/btn-linkedin.svg?v=7" alt="LinkedIn" width="210" />
+    <img src="./assets/btn-linkedin.svg?v=8" alt="LinkedIn" width="210" />
   </a>
   &nbsp;&nbsp;
   <a href="mailto:raldysteven@hotmail.com">
-    <img src="./assets/btn-email.svg?v=7" alt="Email" width="210" />
+    <img src="./assets/btn-email.svg?v=8" alt="Email" width="210" />
   </a>
   &nbsp;&nbsp;
   <a href="https://www.instagram.com/raldylopez/">
-    <img src="./assets/btn-instagram.svg?v=7" alt="Instagram" width="210" />
+    <img src="./assets/btn-instagram.svg?v=8" alt="Instagram" width="210" />
   </a>
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/footer.svg?v=7" alt="Engineered for scale. Crafted with precision." width="100%" />
+  <img src="./assets/footer.svg?v=8" alt="Engineered for scale. Crafted with precision." width="100%" />
 </div>

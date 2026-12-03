@@ -11,7 +11,6 @@
   </defs>
   <rect x="0.5" y="0.5" width="859" height="95" rx="20" fill="#0B0C0F"/>
   <rect x="0.5" y="0.5" width="859" height="95" rx="20" fill="url(#fFill)" stroke="url(#fRim)" stroke-width="1"/>
-  <line x1="60" y1="1.2" x2="800" y2="1.2" stroke="#FFFFFF" stroke-opacity="0.30" stroke-width="0.8"/>
   <text x="36" y="43" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif" font-size="16" font-weight="600" fill="#F5F5F7" letter-spacing="-0.2">Engineered for scale. Crafted with precision.</text>
   <text x="36" y="65" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="12" fill="#8E8E93">Construido para escalar. Diseñado con precisión.</text>
   <text x="824" y="53" text-anchor="end" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" letter-spacing="2" fill="#D1D1D6">RL  ·  RALDYLOPEZ20</text>
