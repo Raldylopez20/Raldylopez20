@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="Raldy Lopez — Full Stack Developer" width="100%" />
+  <a href="https://raldylopez20.github.io/Landing-page-personal-de-servicios/">
+    <img src="./assets/hero.svg" alt="Ing. Raldy Lopez — Full Stack Developer" width="100%" />
+  </a>
 </div>
 
 <br />
