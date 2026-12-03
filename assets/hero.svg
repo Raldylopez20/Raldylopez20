@@ -1,0 +1,179 @@
+<svg width="860" height="270" viewBox="0 0 860 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Deep obsidian surface gradient -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="860" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D0D10"/>
+      <stop offset="55%" stop-color="#09090B"/>
+      <stop offset="100%" stop-color="#0E0D0B"/>
+    </linearGradient>
+
+    <!-- Subtle warm radial glow behind monogram -->
+    <radialGradient id="monogramGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C9A96E" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#C9A96E" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#C9A96E" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Champagne Gold metallic gradient -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6CFA3"/>
+      <stop offset="45%" stop-color="#C9A96E"/>
+      <stop offset="100%" stop-color="#8C7244"/>
+    </linearGradient>
+
+    <!-- Top hairline shimmer gradient -->
+    <linearGradient id="shimmerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C9A96E" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E6CFA3" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#C9A96E" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Subtle vertical divider gradient -->
+    <linearGradient id="vLine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C9A96E" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C9A96E" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#C9A96E" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="859" height="269" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .eyebrow {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 10.5px;
+      letter-spacing: 2.6px;
+      fill: #8E8B82;
+      font-weight: 500;
+    }
+    .status-text {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 10px;
+      letter-spacing: 1.8px;
+      fill: #C9A96E;
+      font-weight: 500;
+    }
+    .name {
+      font-family: Georgia, 'Times New Roman', Didot, serif;
+      font-size: 46px;
+      fill: #F5F2EB;
+      letter-spacing: 0.8px;
+      font-weight: 400;
+    }
+    .role {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+      font-size: 16.5px;
+      fill: #C9A96E;
+      letter-spacing: 3.4px;
+      font-weight: 500;
+    }
+    .tagline {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+      font-size: 13.5px;
+      fill: #A8A59E;
+      letter-spacing: 0.4px;
+      font-weight: 400;
+    }
+    .tech-strip {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 10.5px;
+      fill: #6E6B64;
+      letter-spacing: 1.2px;
+    }
+    .monogram {
+      font-family: Georgia, 'Times New Roman', Didot, serif;
+      font-size: 40px;
+      fill: url(#goldGrad);
+      letter-spacing: 4px;
+      font-weight: 400;
+    }
+    .monogram-sub {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 8.5px;
+      fill: #8C7244;
+      letter-spacing: 3px;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+    @keyframes sweepShimmer {
+      0% { transform: translateX(-260px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(900px); opacity: 0; }
+    }
+    @keyframes breatheEmblem {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+
+    .dot-pulse { animation: pulseDot 3.2s ease-in-out infinite; }
+    .shimmer-bar { animation: sweepShimmer 9s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .emblem-glow { animation: breatheEmblem 6s ease-in-out infinite; }
+  </style>
+
+  <!-- Main obsidian card -->
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="860" height="270" fill="url(#bgGrad)"/>
+
+    <!-- Subtle architectural grid lines -->
+    <line x1="600" y1="24" x2="600" y2="246" stroke="url(#vLine)" stroke-width="1"/>
+    <line x1="48" y1="214" x2="564" y2="214" stroke="#1D1D22" stroke-width="1"/>
+
+    <!-- Animated metallic top-edge shimmer -->
+    <rect class="shimmer-bar" x="0" y="0" width="220" height="1.5" fill="url(#shimmerGrad)"/>
+
+    <!-- Soft ambient glow behind monogram -->
+    <circle class="emblem-glow" cx="730" cy="135" r="105" fill="url(#monogramGlow)"/>
+
+    <!-- Architectural corner brackets (top-left & bottom-right) -->
+    <path d="M 18 32 L 18 18 L 32 18" stroke="#C9A96E" stroke-opacity="0.45" stroke-width="1"/>
+    <path d="M 842 238 L 842 252 L 828 252" stroke="#C9A96E" stroke-opacity="0.45" stroke-width="1"/>
+
+    <!-- Top-left eyebrow -->
+    <text x="48" y="46" class="eyebrow">RALDYLOPEZ20  ·  PORTFOLIO &amp; ENGINEERING</text>
+
+    <!-- Top-right subtle status pill -->
+    <g transform="translate(626, 33)">
+      <rect x="0" y="0" width="194" height="22" rx="11" fill="#131317" stroke="#252420" stroke-width="1"/>
+      <circle class="dot-pulse" cx="14" cy="11" r="3" fill="#C9A96E"/>
+      <text x="25" y="14.5" class="status-text">OPEN FOR PROJECTS</text>
+    </g>
+
+    <!-- Hero Typography -->
+    <text x="48" y="114" class="name">Raldy Lopez</text>
+    <text x="50" y="144" class="role">FULL STACK DEVELOPER</text>
+
+    <!-- Concise value proposition -->
+    <text x="50" y="178" class="tagline">SaaS Platforms  ·  E-Commerce  ·  High-Craft Web Architecture</text>
+    <text x="50" y="198" class="tagline" fill="#7D7A73" font-size="12.5">Plataformas SaaS  ·  Comercio Electrónico  ·  Arquitectura Web de Alto Nivel</text>
+
+    <!-- Bottom core stack line -->
+    <text x="50" y="238" class="tech-strip">REACT  ·  NEXT.JS  ·  NODE.JS  ·  PHP  ·  LARAVEL  ·  SUPABASE  ·  MYSQL</text>
+
+    <!-- Right-side Bespoke RL Monogram Emblem -->
+    <g transform="translate(730, 142)">
+      <!-- Outer rotated architectural diamond -->
+      <polygon points="0,-72 72,0 0,72 -72,0" fill="none" stroke="#C9A96E" stroke-opacity="0.28" stroke-width="1"/>
+      <!-- Inner rotated diamond -->
+      <polygon points="0,-62 62,0 0,62 -62,0" fill="#0B0B0E" fill-opacity="0.7" stroke="#C9A96E" stroke-opacity="0.55" stroke-width="0.9"/>
+      <!-- Corner cardinal ticks -->
+      <circle cx="0" cy="-72" r="1.8" fill="#C9A96E" fill-opacity="0.7"/>
+      <circle cx="72" cy="0" r="1.8" fill="#C9A96E" fill-opacity="0.7"/>
+      <circle cx="0" cy="72" r="1.8" fill="#C9A96E" fill-opacity="0.7"/>
+      <circle cx="-72" cy="0" r="1.8" fill="#C9A96E" fill-opacity="0.7"/>
+      <!-- Monogram Letters -->
+      <text x="0" y="11" text-anchor="middle" class="monogram">RL</text>
+      <!-- Tiny hairline under monogram -->
+      <line x1="-18" y1="22" x2="18" y2="22" stroke="#C9A96E" stroke-opacity="0.5" stroke-width="0.8"/>
+      <text x="0" y="34" text-anchor="middle" class="monogram-sub">EST. DEV</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="859" height="269" rx="10" stroke="#222227" stroke-width="1"/>
+</svg>
